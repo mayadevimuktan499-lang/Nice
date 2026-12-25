@@ -1,4 +1,3 @@
-build.gradle
 plugins { id 'fabric-loom' version '1.14.3' }
 version = '0.1.0'
 dependencies {
