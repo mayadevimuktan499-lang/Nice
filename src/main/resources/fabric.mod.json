@@ -1,4 +1,3 @@
-src/main/resources/fabric.mod.json
 {
   "schemaVersion": 1,
   "id": "starterclient",
